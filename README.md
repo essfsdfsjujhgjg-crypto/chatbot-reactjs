@@ -1,3 +1,6 @@
+<h1>Create using google gemini ai api</h1>
+<img width="1908" height="897" alt="image" src="https://github.com/user-attachments/assets/3aa87bfc-afa6-441b-b816-5e00538e5d9a" />
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
